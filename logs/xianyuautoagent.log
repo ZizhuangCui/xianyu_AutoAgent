@@ -1,0 +1,1558 @@
+2026-04-19 01:16:00.226 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:16:00.984 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:00.986 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:00.986 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:25.696 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:16:26.387 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:26.890 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:26.951 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:26.953 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:26.953 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:27.004 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:27.571 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:28.075 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:28.135 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:28.137 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:28.137 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:28.191 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:28.762 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:29.265 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:29.315 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:29.316 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:29.316 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:29.367 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:29.956 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:30.465 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:30.532 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:30.535 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:30.535 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:30.589 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:31.169 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:31.671 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:31.730 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:31.733 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:31.733 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:31.789 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:32.360 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:32.871 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:32.927 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:32.931 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:32.931 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:32.991 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:33.562 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:34.073 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:34.136 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:34.139 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:34.139 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:34.196 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:34.777 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:35.286 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:35.357 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:35.360 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:35.361 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:35.419 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:35.987 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:36.499 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:36.557 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:36.560 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:36.560 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:36.619 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:37.197 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:37.703 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:37.760 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:37.761 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:37.761 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:37.814 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:38.383 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:38.891 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:38.948 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:38.951 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:38.952 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:39.004 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:39.596 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:40.104 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:40.166 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:40.168 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:40.168 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:40.225 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:40.784 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:41.291 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:16:41.348 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:16:41.351 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:16:41.351 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:16:41.410 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:41.967 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:16:42.477 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:26.975 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:32:27.744 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:27.745 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:27.745 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:46.385 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:32:47.074 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:47.577 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:47.659 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:47.661 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:47.662 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:47.721 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:48.298 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:48.802 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:48.870 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:48.872 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:48.873 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:48.934 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:49.504 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:50.012 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:50.094 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:50.096 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:50.097 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:50.154 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:50.720 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:51.231 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:51.301 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:51.304 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:51.304 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:51.375 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:51.945 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:52.451 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:52.514 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:52.517 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:52.517 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:52.575 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:53.141 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:53.644 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:53.703 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:53.705 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:53.705 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:53.764 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:54.333 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:32:54.834 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:32:54.888 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:32:54.888 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:32:54.889 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:32:54.966 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:45:43.168 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:45:43.671 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:02.795 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 01:46:03.534 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:03.536 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:03.537 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:03.715 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:04.299 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:04.809 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:04.868 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:04.871 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:04.871 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:04.930 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:05.510 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:06.021 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:06.073 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:06.075 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:06.076 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:06.133 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:06.713 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:07.223 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:07.291 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:07.293 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:07.294 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:07.351 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:07.918 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:08.429 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:08.495 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:08.497 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:08.498 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:08.556 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:09.134 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 01:46:09.636 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 01:46:09.711 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 01:46:09.713 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 01:46:09.713 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 01:46:09.784 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:01:53.908 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:01:54.419 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:13.416 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:02:14.185 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:14.187 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:14.188 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:14.354 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:14.936 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:15.446 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:15.517 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:15.519 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:15.519 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:15.574 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:16.141 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:16.643 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:16.704 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:16.707 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:16.707 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:16.761 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:17.329 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:17.835 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:17.916 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:17.917 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:17.917 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:17.991 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:18.562 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:19.064 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:19.128 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:19.131 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:19.132 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:19.190 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:19.755 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:20.263 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:20.331 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:20.334 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:20.335 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:20.387 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:20.953 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:21.456 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:02:21.525 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:02:21.527 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:02:21.527 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:02:21.590 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:02:22.155 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 02:06:04.531 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:06:25.686 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:06:27.075 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:06:27.077 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:06:27.078 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:06:45.888 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:06:46.576 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:46.577 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:46.578 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:47.082 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:06:47.168 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:06:47.171 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:06:47.171 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:06:47.229 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:47.230 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:47.231 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:47.812 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:47.813 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:47.814 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:48.325 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:06:48.395 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:06:48.397 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:06:48.398 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:06:48.457 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:48.458 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:48.459 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:49.027 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:49.027 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:49.028 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:49.538 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:06:49.620 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:06:49.623 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:06:49.623 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:06:49.728 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:49.728 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:49.729 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:50.292 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:50.292 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:50.293 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:06:50.798 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:06:50.868 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:06:50.870 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:06:50.871 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:06:50.939 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:06:50.940 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:06:50.941 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:17:14.109 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:17:14.615 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:43.341 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:33:44.103 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:44.106 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:44.107 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:44.282 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:44.282 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:44.283 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:44.852 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:44.852 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:44.853 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:45.357 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:45.424 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:45.426 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:45.426 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:45.484 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:45.484 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:45.485 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:46.043 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:46.044 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:46.046 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:46.546 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:46.606 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:46.609 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:46.609 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:46.660 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:46.661 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:46.661 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:47.238 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:47.238 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:47.240 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:47.741 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:47.804 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:47.807 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:47.807 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:47.863 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:47.864 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:47.865 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:48.425 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:48.426 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:48.427 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:48.931 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:48.986 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:48.987 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:48.987 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:49.042 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:49.043 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:49.044 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:49.603 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:49.604 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:49.605 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:50.114 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:50.178 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:50.181 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:50.181 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:50.236 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:50.237 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:50.238 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:50.803 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:50.804 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:50.805 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:51.314 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:51.372 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:51.374 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:51.375 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:51.432 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:51.433 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:51.433 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:52.006 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:52.007 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:52.008 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:52.518 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:52.586 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:52.588 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:52.589 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:52.644 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:52.644 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:52.645 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:53.290 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:53.291 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:53.292 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:53.803 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:54.121 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:54.123 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:54.124 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:54.297 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:54.297 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:54.298 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:54.971 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:54.972 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:54.973 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:55.476 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:55.664 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:55.668 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:55.668 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:55.838 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:55.839 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:55.840 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:56.555 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:56.555 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:56.556 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:57.063 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:57.253 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:57.254 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:57.254 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:57.435 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:57.435 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:57.435 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:58.106 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:58.107 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:58.108 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:58.616 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:33:58.810 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:33:58.813 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:33:58.813 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:33:58.987 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:58.988 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:58.990 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:33:59.551 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:33:59.552 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:33:59.552 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:00.063 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:00.143 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:00.145 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:00.145 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:00.203 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:00.204 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:00.206 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:00.772 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:00.773 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:00.774 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:01.277 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:01.336 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:01.339 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:01.339 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:01.390 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:01.391 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:01.391 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:01.964 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:01.965 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:01.966 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:02.476 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:02.544 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:02.547 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:02.547 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:02.605 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:02.606 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:02.606 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:03.185 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:03.186 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:03.187 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:03.690 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:03.755 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:03.756 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:03.756 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:03.821 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:03.822 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:03.823 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:04.397 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:04.397 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:04.398 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:04.904 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:04.973 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:04.976 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:04.976 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:05.031 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:05.031 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:05.032 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:05.601 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:05.601 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:05.601 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:06.111 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:06.173 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:06.176 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:06.176 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:06.228 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:06.229 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:06.230 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:06.800 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:06.802 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:06.803 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:07.313 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:07.370 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:07.372 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:07.372 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:07.424 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:07.424 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:07.425 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:07.984 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:07.984 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:07.985 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:08.489 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:08.550 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:08.553 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:08.553 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:08.604 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:08.605 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:08.606 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:09.173 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:09.173 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:09.175 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:09.684 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:09.747 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:09.749 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:09.750 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:09.805 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:09.806 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:09.807 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:10.381 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:10.382 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:10.382 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:10.883 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:10.945 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:10.948 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:10.948 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:11.001 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:11.002 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:11.003 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:11.567 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:11.568 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:11.569 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:12.079 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:12.131 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:12.132 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:12.132 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:12.183 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:12.183 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:12.183 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:12.751 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:12.752 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:12.753 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:13.255 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:13.327 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:13.330 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:13.331 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:13.383 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:13.384 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:13.385 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:13.955 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:13.956 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:13.958 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:14.465 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:14.533 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:14.536 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:14.537 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:14.592 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:14.593 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:14.594 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:15.159 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:15.160 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:15.161 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:15.672 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:15.759 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:15.763 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:15.764 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:15.827 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:15.828 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:15.829 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:16.390 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:16.390 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:16.391 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:16.901 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:16.970 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:16.974 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:16.974 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:17.032 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:17.033 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:17.033 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:17.596 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:17.596 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:17.598 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:34:18.108 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:34:18.178 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:34:18.181 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:34:18.182 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:34:18.235 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:34:18.237 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:34:18.238 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:06.394 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:50:06.898 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:25.993 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 02:50:26.720 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:26.722 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:26.722 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:26.924 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:26.925 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:26.926 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:27.501 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:27.502 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:27.503 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:28.013 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:28.078 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:28.081 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:28.082 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:28.141 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:28.142 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:28.143 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:28.715 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:28.715 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:28.716 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:29.223 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:29.283 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:29.286 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:29.286 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:29.348 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:29.350 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:29.350 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:29.914 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:29.915 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:29.915 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:30.425 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:30.491 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:30.494 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:30.494 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:30.567 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:30.567 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:30.568 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:31.143 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:31.144 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:31.144 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:31.655 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:31.707 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:31.709 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:31.710 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:31.771 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:31.772 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:31.772 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:32.348 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:32.349 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:32.350 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:32.860 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:32.916 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:32.917 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:32.918 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:32.976 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:32.977 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:32.978 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:33.549 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:33.550 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:33.550 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:34.051 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:34.101 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:34.102 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:34.103 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:34.160 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:34.161 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:34.161 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:34.741 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:34.742 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:34.742 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:35.243 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:35.306 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:35.309 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:35.309 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:35.369 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:35.371 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:35.371 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:35.940 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:35.941 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:35.942 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:36.452 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:36.518 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:36.521 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:36.522 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:36.581 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:36.582 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:36.584 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:37.167 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:37.168 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:37.169 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:37.677 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:37.737 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:37.739 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:37.739 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:37.800 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:37.801 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:37.802 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:38.371 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:38.372 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:38.373 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:38.874 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:38.928 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:38.929 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:38.930 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:38.989 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:38.990 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:38.990 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:39.565 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:39.566 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:39.567 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 02:50:40.070 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 02:50:40.125 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 02:50:40.128 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 02:50:40.129 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 02:50:40.188 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 02:50:40.189 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 02:50:40.189 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:06:25.129 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:06:25.639 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:44.440 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:06:45.193 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:45.195 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:45.195 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:45.366 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:45.956 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:46.459 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:46.522 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:46.525 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:46.525 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:46.587 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:47.153 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:47.655 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:47.709 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:47.712 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:47.712 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:47.769 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:48.335 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:48.838 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:48.886 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:48.887 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:48.887 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:48.944 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:49.516 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:50.022 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:50.086 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:50.089 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:50.090 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:50.144 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:50.721 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:51.232 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:51.299 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:51.302 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:51.303 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:51.358 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:51.919 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:52.427 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:06:52.491 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:06:52.494 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:06:52.495 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:06:52.554 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:06:53.112 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:17:55.621 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:16.949 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:18:18.154 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:18.156 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:18.157 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:36.669 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:18:37.352 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:37.861 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:37.931 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:37.932 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:37.932 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:37.984 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:38.567 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:39.075 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:39.142 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:39.144 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:39.145 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:39.204 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:39.784 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:40.293 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:40.347 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:40.350 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:40.350 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:40.403 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:40.970 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:41.474 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:41.538 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:41.541 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:41.542 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:41.599 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:42.167 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:52.482 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:53.059 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:53.061 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:53.062 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:53.127 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:53.696 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:54.207 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:54.361 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:54.364 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:54.364 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:54.538 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:55.105 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:55.606 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:55.659 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:55.660 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:55.660 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:55.723 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:56.297 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:56.807 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:56.865 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:56.866 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:56.866 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:56.929 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:57.503 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:58.012 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:58.071 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:58.074 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:58.074 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:58.136 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:58.698 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:59.203 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:18:59.260 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:18:59.263 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:18:59.264 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:18:59.319 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:18:59.882 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:19:00.390 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:00.444 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:00.447 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:00.447 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:00.538 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:00.539 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:00.540 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:01.104 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:01.104 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:01.105 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:01.615 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:01.675 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:01.676 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:01.677 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:01.731 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:01.731 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:01.732 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:02.304 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:02.305 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:02.306 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:02.806 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:02.875 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:02.878 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:02.879 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:02.932 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:02.932 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:02.933 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:03.504 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:03.505 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:03.506 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:04.017 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:04.076 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:04.079 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:04.080 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:04.133 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:04.134 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:04.135 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:04.703 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:04.704 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:04.705 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:05.208 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:05.258 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:05.259 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:05.259 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:05.309 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:05.309 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:05.310 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:05.877 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:05.878 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:05.879 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:06.381 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:06.438 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:06.442 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:06.442 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:06.495 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:06.496 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:06.497 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:07.064 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:07.065 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:07.066 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:07.573 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:07.630 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:07.632 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:07.632 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:07.696 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:07.697 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:07.698 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:08.264 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:08.264 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:08.266 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:08.771 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:08.840 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:08.843 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:08.844 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:08.899 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:08.899 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:08.901 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:09.461 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:09.462 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:09.462 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:09.972 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:10.042 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:10.044 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:10.045 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:10.099 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:10.100 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:10.101 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:10.669 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:10.669 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:10.670 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:11.172 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:11.237 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:11.239 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:11.240 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:11.294 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:11.295 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:11.296 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:11.874 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:11.875 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:11.876 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:12.379 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:12.436 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:12.438 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:12.439 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:12.493 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:12.494 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:12.495 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:13.079 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:13.080 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:13.081 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:13.591 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:13.757 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:13.758 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:13.758 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:13.936 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:13.937 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:13.937 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:14.744 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:14.745 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:14.746 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:15.250 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:15.433 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:15.435 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:15.436 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:15.609 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:15.609 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:15.610 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:16.276 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:16.277 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:16.278 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:16.786 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:16.884 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:16.887 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:16.888 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:17.135 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:17.136 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:17.137 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:17.794 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:17.794 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:17.795 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:18.305 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:18.407 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:18.410 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:18.411 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:18.582 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:18.583 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:18.584 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:19.247 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:19.248 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:19.249 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:19.758 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:19.813 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:19.815 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:19.816 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:19.865 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:19.865 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:19.866 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:20.447 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:20.447 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:20.448 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:20.953 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:21.006 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:21.009 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:21.009 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:21.063 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:21.065 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:21.066 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:21.636 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:21.636 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:21.637 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:22.140 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:22.191 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:22.192 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:22.193 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:22.259 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:22.260 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:22.261 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:22.834 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:22.834 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:22.835 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:23.343 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:23.401 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:23.404 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:23.404 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:23.460 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:23.460 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:23.461 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:24.020 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:24.021 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:24.022 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:24.523 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:24.595 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:24.597 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:24.597 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:24.653 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:24.654 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:24.654 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:25.218 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:25.219 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:25.220 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:25.721 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:25.779 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:25.781 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:25.782 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:25.839 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:25.840 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:25.841 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:26.400 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:26.401 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:26.401 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:26.911 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:26.966 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:26.970 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:26.970 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:27.026 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:27.026 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:27.027 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:27.588 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:27.589 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:27.589 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:28.097 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:28.155 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:28.158 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:28.158 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:28.209 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:28.210 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:28.211 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:28.793 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:28.794 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:28.795 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:29.305 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:29.367 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:29.370 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:29.370 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:29.426 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:29.427 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:29.428 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:30.004 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:30.005 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:30.006 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:30.506 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:30.563 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:30.564 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:30.564 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:30.625 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:30.625 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:30.626 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:31.195 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:31.196 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:31.197 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:31.698 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:31.758 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:31.761 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:31.761 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:31.814 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:31.815 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:31.815 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:32.376 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:32.377 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:32.378 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:32.889 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:32.950 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:32.954 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:32.954 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:33.009 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:33.010 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:33.011 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:33.576 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:33.577 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:33.578 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:34.088 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:34.147 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:34.150 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:34.150 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:34.214 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:34.215 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:34.216 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:34.768 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:34.769 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:34.769 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:35.279 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:35.338 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:35.341 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:35.342 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:35.394 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:35.394 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:35.396 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:35.963 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:35.964 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:35.965 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:36.467 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:36.526 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:36.528 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:36.529 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:36.586 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:36.586 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:36.587 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:37.162 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:37.163 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:37.164 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:37.666 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:37.744 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:37.746 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:37.746 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:37.799 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:37.799 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:37.800 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:38.372 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:38.373 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:38.374 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:19:38.877 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:19:38.934 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:19:38.935 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:19:38.935 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:19:38.984 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:19:38.984 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:19:38.984 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:26.688 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:35:27.196 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:35:46.729 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:35:47.474 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:35:47.475 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:35:47.475 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:35:47.638 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:47.638 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:47.639 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:48.215 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:48.215 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:48.216 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:48.726 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:35:48.781 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:35:48.784 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:35:48.784 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:35:48.851 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:48.852 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:48.853 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:49.414 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:49.415 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:49.416 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:49.918 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:35:49.981 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:35:49.984 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:35:49.984 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:35:50.042 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:50.043 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:50.044 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:50.603 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:50.604 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:50.606 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:51.110 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:35:51.178 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:35:51.180 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:35:51.180 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:35:51.238 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:51.239 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:51.240 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:35:51.811 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 03:35:51.811 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 03:35:51.812 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 03:51:18.178 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:51:40.295 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:51:41.492 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:51:41.493 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:51:41.494 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:52:00.379 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 03:52:01.056 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:01.558 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:52:01.637 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:52:01.640 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:52:01.641 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:52:01.698 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:02.280 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:02.785 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:52:02.839 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:52:02.841 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:52:02.841 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:52:02.899 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:03.473 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:03.980 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 03:52:04.041 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 03:52:04.044 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 03:52:04.045 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 03:52:04.099 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 03:52:04.672 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:07:30.755 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:13.479 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 04:19:14.245 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:14.248 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:14.249 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:33.166 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 04:19:33.851 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:34.355 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:34.431 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:34.435 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:34.435 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:34.506 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:35.084 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:35.593 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:35.642 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:35.643 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:35.643 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:35.700 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:36.270 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:36.775 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:36.843 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:36.846 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:36.847 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:36.903 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:37.485 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:37.987 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:38.050 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:38.054 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:38.054 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:38.115 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:38.683 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:39.187 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:39.253 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:39.256 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:39.256 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:39.318 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:39.890 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:40.400 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:40.469 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:40.472 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:40.473 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:40.531 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:41.104 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:19:41.613 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 04:19:41.699 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 04:19:41.701 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 04:19:41.701 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 04:19:41.758 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 04:52:47.489 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 04:52:47.999 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 05:09:54.410 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 05:09:55.664 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 05:09:55.666 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 05:09:55.666 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 05:09:55.824 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 05:09:56.384 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 05:09:56.944 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 05:09:57.000 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 05:09:57.002 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 05:09:57.002 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 05:09:57.063 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 05:09:57.633 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 05:09:58.144 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 05:09:58.197 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 05:09:58.200 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 05:09:58.201 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 05:09:58.256 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 05:20:15.980 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 05:20:16.482 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:40.050 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 06:08:40.829 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:40.831 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:40.831 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:41.005 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:41.569 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:42.073 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:42.147 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:42.150 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:42.150 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:42.206 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:42.770 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:43.280 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:43.340 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:43.343 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:43.344 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:43.400 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:43.969 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:44.479 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:44.541 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:44.543 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:44.543 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:44.601 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:45.164 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:45.665 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:45.725 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:45.728 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:45.728 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:45.781 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:46.350 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:46.852 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:46.911 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:46.914 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:46.914 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:46.969 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:47.536 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:48.046 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:48.112 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:48.115 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:48.115 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:48.169 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:48.741 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:49.249 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:49.309 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:49.312 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:49.312 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:49.370 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:49.939 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:50.445 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:50.507 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:50.509 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:50.509 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:50.569 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:51.136 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:51.640 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:51.702 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:51.705 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:51.705 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:51.764 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:52.342 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:52.852 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:52.938 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:52.941 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:52.941 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:52.997 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:53.572 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:54.077 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:54.136 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:54.138 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:54.139 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:54.193 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:54.762 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:55.271 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:55.355 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:55.358 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:55.359 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:55.417 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:55.998 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:56.501 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:56.682 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:56.683 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:56.684 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:56.748 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:57.572 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:58.080 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:58.240 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:58.243 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:58.244 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:58.418 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:59.111 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:08:59.616 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:08:59.819 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:08:59.821 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:08:59.821 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:08:59.997 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 06:09:00.761 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:00.761 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:00.762 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:01.272 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:01.549 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:01.552 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:01.553 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:01.727 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:01.728 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:01.729 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:02.429 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:02.430 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:02.431 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:02.940 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:03.001 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:03.002 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:03.002 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:03.054 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:03.054 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:03.054 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:03.632 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:03.634 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:03.635 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:04.143 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:04.213 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:04.216 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:04.216 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:04.268 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:04.269 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:04.269 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:04.844 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:04.844 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:04.845 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:05.346 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:05.407 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:05.410 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:05.410 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:05.468 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:05.468 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:05.469 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:06.039 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:06.040 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:06.041 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:06.547 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:06.624 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:06.627 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:06.627 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:06.682 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:06.683 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:06.684 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:07.249 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:07.249 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:07.249 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:07.759 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:07.820 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:07.822 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:07.822 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:07.876 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:07.877 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:07.878 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:08.441 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:08.442 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:08.443 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:08.953 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:09.016 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:09.019 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:09.019 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:09.072 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:09.073 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:09.074 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:09.644 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:09.645 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:09.646 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:10.157 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:10.218 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: maximum recursion depth exceeded while calling a Python object
+2026-04-19 06:09:10.971 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:10.974 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:10.975 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:11.030 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:11.031 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:11.032 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:11.598 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:11.598 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:11.599 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:12.110 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:12.193 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:12.197 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:12.197 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:12.253 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:12.254 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:12.255 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:12.817 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:12.817 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:12.818 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:13.321 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:13.383 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:13.387 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:13.387 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:13.438 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:13.438 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:13.438 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:14.006 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:14.007 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:14.008 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:14.517 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:14.603 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:14.606 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:14.606 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:14.661 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:14.662 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:14.664 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:15.231 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:15.233 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:15.233 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:15.738 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:15.792 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:15.793 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:15.793 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:15.848 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:15.849 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:15.849 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:16.419 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:16.420 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:16.421 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:16.927 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:16.994 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:16.997 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:16.998 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:17.053 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:17.054 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:17.055 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:17.626 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:17.627 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:17.627 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:18.133 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:18.193 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:18.196 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:18.197 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:18.257 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:18.258 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:18.259 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:18.830 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:18.830 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:18.831 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:19.339 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:19.400 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:19.403 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:19.404 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:19.461 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:19.463 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:19.463 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:20.035 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:20.036 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:20.037 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:20.544 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:20.620 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:20.628 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:20.628 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:20.688 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:20.688 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:20.689 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:21.260 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:21.261 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:21.262 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:09:21.772 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:09:21.841 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:09:21.844 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:09:21.845 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:09:21.897 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:09:21.897 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:09:21.897 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:14.811 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 06:21:15.322 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:34.379 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 06:21:35.140 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:35.142 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:35.142 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:35.315 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:35.316 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:35.317 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:35.889 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:35.890 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:35.892 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:36.394 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:36.460 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:36.463 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:36.464 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:36.521 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:36.522 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:36.523 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:37.092 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:37.093 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:37.094 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:37.601 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:37.680 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:37.681 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:37.681 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:37.736 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:37.736 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:37.737 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:38.321 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:38.322 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:38.322 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:38.832 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:38.889 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:38.892 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:38.892 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:38.949 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:38.950 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:38.951 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:39.527 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:39.528 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:39.529 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:40.033 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:40.089 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:40.093 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:40.093 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:40.150 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:40.151 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:40.152 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:40.725 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:40.725 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:40.726 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:41.227 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:21:41.299 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:21:41.303 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:21:41.303 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 06:21:41.361 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:41.362 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:41.363 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:21:41.943 | ERROR    | XianyuApis:get_token:205 - ❌ 触发风控: ['FAIL_SYS_USER_VALIDATE', 'RGV587_ERROR::SM::哎哟喂,被挤爆啦,请稍后重试']
+2026-04-19 06:21:41.943 | ERROR    | XianyuApis:get_token:206 - 🔴 系统目前无法自动解决，请进入闲鱼网页版-点击消息-过滑块-复制最新的Cookie
+2026-04-19 06:21:41.944 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: EOF when reading a line
+2026-04-19 06:38:27.454 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 06:54:18.634 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 06:54:19.615 | DEBUG    | XianyuApis:hasLogin:126 - Login成功
+2026-04-19 06:54:19.616 | DEBUG    | XianyuApis:update_env_cookies:83 - 已更新.env文件中的COOKIES_STR
+2026-04-19 06:54:19.616 | INFO     | XianyuApis:get_token:145 - 重新登录成功，重新尝试获取token
+2026-04-19 07:11:14.177 | ERROR    | XianyuApis:get_token:253 - Token API请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
+2026-04-19 07:11:14.845 | WARNING  | XianyuApis:get_token:238 - Token API调用失败，错误信息: ['FAIL_SYS_SESSION_EXPIRED::Session过期']
+2026-04-19 07:11:15.355 | WARNING  | XianyuApis:get_token:142 - 获取token失败，尝试重新登陆
+2026-04-19 07:38:15.880 | ERROR    | XianyuApis:hasLogin:136 - Login请求异常: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))
