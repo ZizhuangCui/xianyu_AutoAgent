@@ -14,6 +14,33 @@ import random
 from utils.xianyu_utils import generate_mid, generate_uuid, trans_cookies, generate_device_id, decrypt
 from XianyuAgent import XianyuReplyBot
 from context_manager import ChatContextManager
+from notify_order import send_order_email
+
+# 首条消息自动秒回的套餐介绍文本
+MENU_TEXT = """您好，欢迎咨询三角洲行动烽火地带陪玩服务！
+
+【体验单】单次护航保底收益
+· 机密地图：168元，保底588万哈夫币
+· 绝密地图：188元，保底888万哈夫币
+
+【赚钱套餐】按小时计费，物资有保底
+· 基础打手：82元/小时，普通地图≥600万/小时
+· 进阶打手：112元/小时，机密地图≥800万/小时
+· 高端打手：135元/小时，绝密地图≥1200万/小时
+· 顶级打手：195元+/小时，顶配全程护送
+
+有任何问题欢迎留言，选好套餐直接拍下备注即可！"""
+
+# 买家付款后：发送订单信息收集表
+ORDER_INFO_FORM = """感谢您的下单！🎮
+
+为了给您安排打手上线，请回复以下信息：
+
+游戏id：
+游戏平台（wegame / steam国服 / steam国际服）：
+备注（是否纯小白需要打手指引，或其他要求）：
+
+填写完成后我们将尽快为您安排～"""
 
 
 class XianyuLive:
@@ -26,7 +53,13 @@ class XianyuLive:
         self.myid = self.cookies['unb']
         self.device_id = generate_device_id(self.myid)
         self.context_manager = ChatContextManager()
-        
+
+        # 存储 chat_id -> buyer_user_id 的映射，用于订单付款后定向回复
+        self.chat_user_map = {}
+
+        # 存储 chat_id -> 订单基础信息，等待买家填写收集表
+        self.order_info_pending = {}
+
         # 心跳相关配置
         self.heartbeat_interval = int(os.getenv("HEARTBEAT_INTERVAL", "15"))  # 心跳间隔，默认15秒
         self.heartbeat_timeout = int(os.getenv("HEARTBEAT_TIMEOUT", "5"))     # 心跳超时，默认5秒
@@ -353,6 +386,46 @@ class XianyuLive:
 
         return json.dumps(summary, ensure_ascii=False)
 
+    def parse_order_info(self, message: str) -> dict:
+        """从买家回复中提取游戏ID、平台、备注"""
+        info = {"game_id": "", "platform": "", "notes": ""}
+        for line in message.strip().splitlines():
+            sep = "：" if "：" in line else ":"
+            if sep not in line:
+                continue
+            key, _, val = line.partition(sep)
+            key, val = key.strip(), val.strip()
+            if not val:
+                continue
+            key_lower = key.lower()
+            if "id" in key_lower or "游戏id" in key_lower:
+                info["game_id"] = val
+            elif "平台" in key_lower:
+                info["platform"] = val
+            elif "备注" in key_lower:
+                info["notes"] = val
+        return info
+
+    def generate_order_card(self, game_id: str, platform: str, notes: str, order_time: str) -> str:
+        """生成结构化订单信息卡片"""
+        is_newbie = notes and any(k in notes for k in ("小白", "新手", "不会", "指引"))
+        tip = ""
+        if is_newbie:
+            tip = f"\n\n📌 注意事项：客户为纯小白，操作请全程指挥带领，优先保障撤离安全。"
+        elif notes:
+            tip = f"\n\n📌 注意事项：{notes}"
+
+        return f"""📋 订单信息
+
+接单渠道：闲鱼自动客服
+客户游戏 ID：{game_id or '待确认'}
+接单时间：{order_time}
+平台：{platform or '待确认'}
+
+付款状态：✅ 已付款
+客户备注：{notes or '无'}
+订单状态：⏳ 待开始{tip}"""
+
     async def handle_message(self, message_data, websocket):
         """处理所有类型的消息"""
         try:
@@ -417,9 +490,18 @@ class XianyuLive:
                     logger.info(f'买家 {user_url} 交易关闭')
                     return
                 elif message['3']['redReminder'] == '等待卖家发货':
-                    user_id = message['1'].split('@')[0]
-                    user_url = f'https://www.goofish.com/personal?userId={user_id}'
-                    logger.info(f'交易成功 {user_url} 等待卖家发货')
+                    order_chat_id = message['1'].split('@')[0]
+                    buyer_id = self.chat_user_map.get(order_chat_id)
+                    if buyer_id:
+                        await self.send_msg(websocket, order_chat_id, buyer_id, ORDER_INFO_FORM)
+                        self.order_info_pending[order_chat_id] = {
+                            "buyer_id": buyer_id,
+                            "order_time": time.strftime("%Y-%m-%d %H:%M"),
+                        }
+                        logger.info(f'已向买家 {buyer_id} 发送订单信息收集表')
+                    else:
+                        logger.warning(f'订单 chat_id={order_chat_id} 未找到买家ID，无法自动回复')
+                    logger.info(f'交易成功，等待卖家发货，chat_id: {order_chat_id}')
                     return
 
             except:
@@ -449,7 +531,11 @@ class XianyuLive:
             url_info = message["1"]["10"]["reminderUrl"]
             item_id = url_info.split("itemId=")[1].split("&")[0] if "itemId=" in url_info else None
             chat_id = message["1"]["2"].split('@')[0]
-            
+
+            # 记录 chat_id -> buyer_id 映射，供订单付款后自动回复使用
+            if send_user_id != self.myid:
+                self.chat_user_map[chat_id] = send_user_id
+
             if not item_id:
                 logger.warning("无法获取商品ID")
                 return
@@ -475,6 +561,49 @@ class XianyuLive:
             logger.info(f"用户: {send_user_name} (ID: {send_user_id}), 商品: {item_id}, 会话: {chat_id}, 消息: {send_message}")
             
             
+            # 检查是否处于等待买家填写订单信息状态
+            if chat_id in self.order_info_pending and send_user_id != self.myid:
+                order_data = self.order_info_pending[chat_id]
+
+                # 用 AI 从买家任意格式的回复中提取信息
+                info = bot.extract_order_info(send_message)
+
+                # 关键字段（游戏ID 和 平台）都拿到了 → 生成订单卡片
+                if info and (info.get("game_id") or info.get("platform")):
+                    self.order_info_pending.pop(chat_id)
+                    card = self.generate_order_card(
+                        info.get("game_id", ""),
+                        info.get("platform", ""),
+                        info.get("notes", ""),
+                        order_data.get("order_time", ""),
+                    )
+                    await self.send_msg(websocket, chat_id, send_user_id, card)
+                    send_order_email(card, send_user_name)
+                    logger.info(f'已生成订单卡片并发送 chat_id={chat_id}')
+                elif not order_data.get("asked_retry"):
+                    # 第一次没解析到，追问一次
+                    order_data["asked_retry"] = True
+                    retry_msg = (
+                        "收到！麻烦再确认一下以下信息方便我们安排打手～\n\n"
+                        "游戏id：\n"
+                        "游戏平台（wegame / steam国服 / steam国际服）："
+                    )
+                    await self.send_msg(websocket, chat_id, send_user_id, retry_msg)
+                    logger.info(f'订单信息解析失败，已追问一次 chat_id={chat_id}')
+                else:
+                    # 已经追问过了，用已有内容生成卡片（字段可能为空）
+                    self.order_info_pending.pop(chat_id)
+                    card = self.generate_order_card(
+                        info.get("game_id", "") if info else "",
+                        info.get("platform", "") if info else "",
+                        info.get("notes", "") if info else send_message,
+                        order_data.get("order_time", ""),
+                    )
+                    await self.send_msg(websocket, chat_id, send_user_id, card)
+                    send_order_email(card, send_user_name)
+                    logger.info(f'追问后仍解析不全，已兜底生成订单卡片 chat_id={chat_id}')
+                return
+
             # 如果当前会话处于人工接管模式，不进行自动回复
             if self.is_manual_mode(chat_id):
                 logger.info(f"🔴 会话 {chat_id} 处于人工接管模式，跳过自动回复")
@@ -507,6 +636,15 @@ class XianyuLive:
             
             # 获取完整的对话上下文
             context = self.context_manager.get_context_by_chat(chat_id)
+
+            # 首条消息：立即秒回套餐介绍，无需等待AI，直接返回
+            if not context:
+                logger.info(f"新会话 {chat_id}，立即发送套餐介绍")
+                await self.send_msg(websocket, chat_id, send_user_id, MENU_TEXT)
+                self.context_manager.add_message_by_chat(chat_id, send_user_id, item_id, "user", send_message)
+                self.context_manager.add_message_by_chat(chat_id, self.myid, item_id, "assistant", MENU_TEXT)
+                return
+
             # 生成回复
             bot_reply = bot.generate_reply(
                 send_message,
@@ -523,10 +661,17 @@ class XianyuLive:
             self.context_manager.add_message_by_chat(chat_id, send_user_id, item_id, "user", send_message)
             
             # 检查是否为价格意图，如果是则增加议价次数
+            # if bot.last_intent == "price":
+            #     self.context_manager.increment_bargain_count_by_chat(chat_id)
+            #     bargain_count = self.context_manager.get_bargain_count_by_chat(chat_id)
+            #     logger.info(f"用户 {send_user_name} 对商品 {item_id} 的议价次数: {bargain_count}")
+
             if bot.last_intent == "price":
                 self.context_manager.increment_bargain_count_by_chat(chat_id)
                 bargain_count = self.context_manager.get_bargain_count_by_chat(chat_id)
                 logger.info(f"用户 {send_user_name} 对商品 {item_id} 的议价次数: {bargain_count}")
+            elif bot.last_intent == "unified_reply":
+                logger.info("当前消息使用统一回复模式")
             
             # 添加机器人回复到上下文
             self.context_manager.add_message_by_chat(chat_id, self.myid, item_id, "assistant", bot_reply)
@@ -747,6 +892,49 @@ def check_and_complete_env():
     if updated:
         logger.info("新的配置已保存/更新至 .env 文件中")
 
+def setup_logger() -> None:
+    log_level = os.getenv("LOG_LEVEL", "DEBUG").upper()
+    log_dir = os.getenv("LOG_DIR", "logs")
+    log_file = os.getenv("LOG_FILE", "xianyuautoagent.log")
+
+    os.makedirs(log_dir, exist_ok=True)
+    log_path = os.path.join(log_dir, log_file)
+
+    logger.remove()
+
+    log_format = (
+        "<green>{time:YYYY-MM-DD HH:mm:ss.SSS}</green> | "
+        "<level>{level: <8}</level> | "
+        "<cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - "
+        "<level>{message}</level>"
+    )
+
+    logger.add(
+        sys.stderr,
+        level=log_level,
+        format=log_format,
+        enqueue=True,
+        backtrace=True,
+        diagnose=True,
+    )
+
+    logger.add(
+        log_path,
+        level=log_level,
+        format="{time:YYYY-MM-DD HH:mm:ss.SSS} | {level: <8} | {name}:{function}:{line} - {message}",
+        encoding="utf-8",
+        enqueue=True,
+        backtrace=True,
+        diagnose=True,
+        rotation="00:00",
+        retention="30 days",
+        compression="zip",
+    )
+
+    logger.info(f"日志级别设置为: {log_level}")
+    logger.info(f"日志文件路径: {log_path}")
+
+
 
 if __name__ == '__main__':
     # 加载环境变量
@@ -759,15 +947,17 @@ if __name__ == '__main__':
         logger.info("已加载 .env.example 默认配置")
     
     # 配置日志级别
-    log_level = os.getenv("LOG_LEVEL", "DEBUG").upper()
-    logger.remove()  # 移除默认handler
-    logger.add(
-        sys.stderr,
-        level=log_level,
-        format="<green>{time:YYYY-MM-DD HH:mm:ss.SSS}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>"
-    )
-    logger.info(f"日志级别设置为: {log_level}")
+    # log_level = os.getenv("LOG_LEVEL", "DEBUG").upper()
+    # logger.remove()  # 移除默认handler
+    # logger.add(
+    #     sys.stderr,
+    #     level=log_level,
+    #     format="<green>{time:YYYY-MM-DD HH:mm:ss.SSS}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>"
+    # )
+    # logger.info(f"日志级别设置为: {log_level}")
     
+    setup_logger()
+
     # 交互式检查并补全配置
     check_and_complete_env()
     
